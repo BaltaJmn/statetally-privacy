@@ -1,0 +1,19 @@
+/* Statetally: cool paper, ink green, one flat colour per place. */
+:root { color-scheme: light dark; --paper: #f3f6f5; --sheet: #fff; --ink: #12231e; --dim: #566660; --line: #cfd9d5; --act: #0b5d4b; --a: #c8452b; --b: #2a5fa8; --c: #b98209; --d: #7a4a9c }
+@media (prefers-color-scheme: dark) { :root { --paper: #0e1614; --sheet: #18221f; --ink: #eaf1ee; --dim: #9dada7; --line: #32403b; --act: #5fd0b1; --a: #f07a5e; --b: #7faef0; --c: #ebc04e; --d: #c097e2 } }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 -apple-system, "SF Pro Text", system-ui, sans-serif }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 1.6rem 1.2rem 3rem }
+header { display: flex; align-items: center; gap: .8rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line) }
+header img { width: 44px; height: 44px; border-radius: 10px }
+header b, h1, h2, dt, .n { font-family: ui-serif, "New York", Georgia, serif }
+header b { font-size: 1.2rem } header a { color: inherit; text-decoration: none; display: flex; align-items: center; gap: .8rem }
+h1 { font-size: clamp(1.9rem, 6vw, 2.9rem); line-height: 1.12; margin: 2.2rem 0 1rem; text-wrap: balance }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 .4rem }
+p { margin: 0 0 .9rem } .lead { font-size: 1.15rem; color: var(--dim) } a { color: var(--act) }
+.board { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; margin: 1.6rem 0 }
+.board svg { width: 100%; height: auto; display: block }
+.board p { margin: .7rem 0 0; font-size: .92rem; color: var(--dim) } .key { display: inline-block; width: .7em; height: .7em; border-radius: 2px; margin-right: .3em }
+dl { margin: 1.4rem 0 } dt { font-weight: 600; font-size: 1.1rem; margin-top: 1.3rem } dd { margin: .2rem 0 0 }
+ul { padding-left: 1.2rem } li { margin: .25rem 0 }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 1.1rem; font-size: .95rem }
